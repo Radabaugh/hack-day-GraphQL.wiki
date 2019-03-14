@@ -1,4 +1,4 @@
-#### Creating Links with Mutations
+# Creating Links with Mutations
 Put the code below into the left panel of GraphiQL, and press the `play` button.
 ```
 mutation {
@@ -26,7 +26,7 @@ You can expect to see output that looks like this:
 }
 ```
 
-#### Trying Out Queries with GraphiQL
+## Trying Out Queries with GraphiQL
 Try out a simple query like:
 ```
 {
@@ -59,6 +59,24 @@ You can expect to see output that looks like this:
         "description": "Best tools!"
       }
     ]
+  }
+}
+```
+## Create Links while signed in
+After a user is signed in, their user information will populate the `postedBy` data.
+```
+mutation {
+  createLink(
+    url: "http://npmjs.com/package/graphql-tools",
+    description: "Best tools!"
+  ) {
+    id
+    url
+    description
+    postedBy {
+      id
+      name
+    }
   }
 }
 ```
