@@ -1,6 +1,6 @@
 # Users can Vote on Links
 The following mutation will "vote" for link 5 with the current user.
-```
+```graphql
 mutation {
   createVote(linkId:"5") {
     link {
@@ -13,7 +13,7 @@ mutation {
 }
 ```
 ## See Votes on All Links
-```
+```graphql
 {
   allLinks{
     url
