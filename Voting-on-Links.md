@@ -12,3 +12,15 @@ mutation {
   }
 }
 ```
+## See Votes on All Links
+```
+{
+  allLinks{
+    url
+    description
+    votes {
+      id
+    }
+  }
+}
+```
