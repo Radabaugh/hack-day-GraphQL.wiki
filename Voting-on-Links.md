@@ -24,3 +24,20 @@ mutation {
   }
 }
 ```
+
+## See What Links Users are Voting on
+```graphql
+query {
+  allLinks {
+    id
+    postedBy {
+      name
+      votes {
+        link {
+          description
+        }
+      }
+    }
+  }
+}
+```
